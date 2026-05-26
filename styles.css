@@ -1,0 +1,45 @@
+
+body{
+   background-color: rgb(196, 202, 204);
+    font-family:Geotgia,serif;
+    color:#1A1A1A;
+}
+h1 {
+    color:#5B9BBE;
+    font-size:2.5rem;
+}
+header{
+    padding:1.5rem 2rem;
+    border-bottom: 1px solid #1A1A1A;
+}
+nav a{
+    color:#5B9BBE;
+}
+main{
+    padding: 3rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;   
+}
+.metodo-titulo{
+    font-size: 1.1rem;
+    letter-spacing:0.5em;
+    text-transform:uppercase;
+    margin-bottom: 0.25rem;
+    color:#5B9BBE;
+}
+.precio{
+    font-family: bold;
+    color: #5B9BBE;
+}
+
+#boton-reservar{
+    display: block;
+    margin-top: 1rem;
+    padding: 0.5rem 1.25rem;
+    background-color: #5B9BBE
+    color: #F2F0EA;
+    border: none;
+    font-family: Georgia, serif;
+    font-size: 1rem
+    cursor:pointer;
+}
